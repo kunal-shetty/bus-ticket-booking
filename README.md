@@ -10,8 +10,8 @@ This project demonstrates GUI-based development using the MVC pattern, FXML view
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/kunal-shetty/Bus-Ticket-Booking-System.git
-cd Bus-Ticket-Booking-System
+git clone https://github.com/kunal-shetty/bus-ticket-booking.git
+cd bus-ticket-booking
 ```
 
 ### 2. Install & Start MySQL
